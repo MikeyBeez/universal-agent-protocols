@@ -1,0 +1,32 @@
+# Universal Agent Protocols - Python Dependencies
+
+# Core ML
+torch>=2.1.0
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+
+# LLM APIs
+anthropic>=0.7.0
+openai>=1.3.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Training
+wandb>=0.15.0
+tensorboard>=2.14.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+jupyter>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+pyyaml>=6.0.0
