@@ -1,5 +1,7 @@
 # Universal Agent Protocols (UAP)
 
+this is a new project.  the readme is in good shape, but the router has not yet been built.  
+
 **A function-calling standard for LLM agent interoperability**
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
