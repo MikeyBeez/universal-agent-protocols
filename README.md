@@ -1,6 +1,7 @@
 # Universal Agent Protocols (UAP)
 
-this is a new project.  the readme is in good shape, but the router has not yet been built.  
+This is a new project.  the readme is in good shape, but the router has not yet been built.  
+the docs are actually helpful, but the tools have not yet been built.  
 
 **A function-calling standard for LLM agent interoperability**
 
